@@ -1,0 +1,19 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Foundry build output
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Private prediction backups
+prediction-*.json
+calledit-prediction-*.json
+.netlify/
